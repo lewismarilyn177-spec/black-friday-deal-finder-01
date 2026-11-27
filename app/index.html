@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Black Friday deal finder</title>
+<meta name="description" content="Black Friday and Cyber Monday deals found and price-checked, with an honest verdict on every one.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="mast">
+    <span class="logo" aria-hidden="true">◭</span>
+    <div><h1>Bargain Beacon</h1><p class="tag">Black Friday · Cyber Monday — every deal checked, every verdict earned</p></div>
+  </div>
+  <div class="filters" id="filterbar">
+    <input id="q" type="search" placeholder="Search products, brands, stores…" aria-label="Search deals">
+    <select id="cat" aria-label="Category">
+      <option value="all">All categories</option>
+      <option>Laptops</option><option>Desktops</option><option>Graphics Cards</option>
+      <option>TVs</option><option>Audio</option><option>Monitors</option><option>Storage</option>
+      <option>Motherboards</option><option>PC Cases</option><option>Wearables</option><option>Power</option>
+      <option>Kitchen</option><option>Toys</option><option>Fashion</option><option>Gaming</option><option>Streaming</option>
+    </select>
+    <select id="store" aria-label="Store"><option value="all">All stores</option></select>
+    <select id="minOff" aria-label="Minimum discount">
+      <option value="0">Any discount</option><option value="20">20%+ off</option>
+      <option value="30">30%+ off</option><option value="50">50%+ off</option>
+    </select>
+    <select id="sort" aria-label="Sort">
+      <option value="best">Best deals first</option><option value="off">Biggest discount</option>
+      <option value="saved">Most money saved</option><option value="price">Cheapest first</option>
+    </select>
+    <button id="reset" type="button">Reset</button>
+  </div>
+  <p class="count" id="count"></p>
+</header>
+<main><div class="grid" id="grid"></div></main>
+<div id="sources"></div>
+</body>
+</html>

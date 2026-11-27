@@ -1,0 +1,63 @@
+:root {
+  --bg: #0e1117; --panel: #161b26; --ink: #eef1f7; --dim: #9aa3b5;
+  --hot: #ff4d3d; --gold: #ffb347; --good: #38c172; --line: #252c3a;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, "Segoe UI", Roboto, sans-serif; }
+.top { padding: 20px 24px 12px; border-bottom: 1px solid var(--line); background: linear-gradient(180deg, #1a2030, var(--bg)); }
+.mast { display: flex; gap: 12px; align-items: center; }
+.logo { font-size: 34px; color: var(--hot); filter: drop-shadow(0 0 8px #ff4d3d88); }
+h1 { margin: 0; font-size: 26px; letter-spacing: .5px; }
+.tag { margin: 2px 0 0; color: var(--dim); font-size: 13px; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.filters input, .filters select, .filters button {
+  background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 9px 12px; font: inherit;
+}
+.filters input { flex: 1 1 220px; }
+.filters button { cursor: pointer; }
+.filters button:hover { border-color: var(--hot); }
+.count { color: var(--dim); font-size: 13px; margin: 10px 0 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; padding: 18px 24px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 6px; cursor: pointer; }
+.card:hover { border-color: #3a445a; }
+.card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.store { color: var(--gold); font-weight: 600; font-size: 13px; }
+.ribbon { font-size: 11px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; }
+.r-low { background: #38c17226; color: var(--good); border: 1px solid var(--good); }
+.r-strong { background: #ffb34726; color: var(--gold); border: 1px solid var(--gold); }
+.r-fair { background: #9aa3b526; color: var(--dim); border: 1px solid var(--dim); }
+.r-bad { background: #ff4d3d26; color: var(--hot); border: 1px solid var(--hot); }
+.product { margin: 0; font-size: 16px; }
+.brand-cat { margin: 0; color: var(--dim); font-size: 12px; }
+.prices { display: flex; align-items: baseline; gap: 8px; }
+.now { font-size: 22px; font-weight: 800; color: #fff; }
+.was { color: var(--dim); }
+.off { color: var(--good); font-weight: 700; font-size: 13px; }
+.evidence { margin: 0; font-size: 13px; color: #c7cede; }
+.meta { margin: 0; font-size: 11.5px; color: var(--dim); }
+.src { color: var(--dim); }
+.card-actions { display: flex; gap: 8px; margin-top: auto; padding-top: 8px; }
+.buy, .detail { border-radius: 8px; padding: 8px 12px; font: inherit; font-size: 13.5px; cursor: pointer; text-decoration: none; text-align: center; }
+.buy { flex: 1; background: var(--hot); color: #fff; font-weight: 700; }
+.buy:hover { background: #ff6a5b; }
+.detail { background: transparent; border: 1px solid var(--line); color: var(--dim); }
+.empty { grid-column: 1/-1; color: var(--dim); padding: 30px; text-align: center; }
+.modal { position: fixed; inset: 0; background: #000a; display: grid; place-items: center; padding: 16px; z-index: 5; }
+.sheet { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; max-width: 560px; width: 100%; padding: 20px; position: relative; display: flex; flex-direction: column; gap: 8px; }
+.close { position: absolute; top: 8px; right: 12px; background: none; border: 0; color: var(--dim); font-size: 22px; cursor: pointer; }
+.facts { margin: 0; display: grid; grid-template-columns: 110px 1fr; gap: 6px 10px; font-size: 13.5px; }
+.facts dt { color: var(--dim); }
+.facts dd { margin: 0; }
+.facts a { color: var(--gold); }
+.compare h4 { margin: 0 0 4px; font-size: 13px; color: var(--dim); }
+.cmp-row { margin: 2px 0; font-size: 14px; }
+.buy.big { margin-top: 8px; }
+.footer { padding: 16px 24px 30px; color: var(--dim); font-size: 13px; border-top: 1px solid var(--line); }
+.footer ul { padding-left: 18px; }
+.footer a { color: var(--gold); }
+@media (max-width: 640px) {
+  .top { padding: 14px 12px 10px; }
+  .grid { grid-template-columns: 1fr; padding: 12px; }
+  .filters input, .filters select { width: 100%; flex-basis: auto; }
+  .now { font-size: 20px; }
+}
